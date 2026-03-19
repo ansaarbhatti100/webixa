@@ -1,0 +1,238 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | AI Digital Agency</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=6">
+    <link href="https://unpkg.com/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        .blog-card {
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .blog-img {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(45deg, rgba(59, 130, 246, 0.2), rgba(139, 92, 246, 0.2));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .blog-img i {
+            font-size: 4rem;
+            opacity: 0.5;
+        }
+
+        .blog-content {
+            padding: 2rem;
+        }
+
+        .blog-meta {
+            font-size: 0.85rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Floating Ramadan Logo -->
+    <div class="floating-ramadan fade-in">
+        <img src="assets/ramadan.svg" alt="Ramadan Kareem" />
+    </div>
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo text-gradient">AI Agency.</a>
+            <nav class="nav-links">
+                <a href="index.html" data-i18n="nav_home">Home</a>
+                <a href="about.html" data-i18n="nav_about">About Us</a>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+                <a href="pricing.html" data-i18n="nav_pricing">Pricing</a>
+                <a href="blog.html" class="active" data-i18n="nav_blog">Blog</a>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+            </nav>
+            <div class="nav-right">
+                <!-- Header Socials -->
+                <div class="header-socials">
+                    <a href="#" aria-label="Facebook" class="social-fb"><i class="ri-facebook-circle-fill"></i></a>
+                    <a href="#" aria-label="Instagram" class="social-ig"><i class="ri-instagram-line"></i></a>
+                    <a href="#" aria-label="TikTok" class="social-tt"><i class="ri-tiktok-fill"></i></a>
+                </div>
+                <div class="lang-switcher">
+                    <button class="lang-btn">
+                        <i class="ri-global-line"></i>
+                        <span class="current-lang-text">English</span>
+                        <i class="ri-arrow-down-s-line"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <span class="lang-option active" onclick="changeLanguage('en')">English</span>
+                        <span class="lang-option" onclick="changeLanguage('ur')">????</span>
+                        <span class="lang-option" onclick="changeLanguage('ar')">???????</span>
+                        <span class="lang-option" onclick="changeLanguage('fr')">Fran�ais</span>
+                    </div>
+                </div>
+                <div class="menu-toggle"><span></span><span></span><span></span></div>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding-top: 100px;">
+        <!-- Page Header -->
+        <section class="section" style="padding-bottom: 2rem;">
+            <div class="container text-center">
+                <h1 class="text-gradient fade-in" style="font-size: 3.5rem; margin-bottom: 1rem;"
+                    data-i18n="blog_title">Latest Insights</h1>
+                <p class="fade-in">Articles on Web Development, AI, and Digital Marketing.</p>
+            </div>
+        </section>
+
+                <!-- Blog Grid -->
+        <section class="section">
+            <div class="container grid grid-3">
+
+                <!-- Post 1 -->
+                <article class="glass-card blog-card fade-in">
+                    <div class="blog-img" style="background: none;"><img src="assets/img/blog-1.png" alt="AI Developer" style="width: 100%; height: 100%; object-fit: cover;"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">Artificial Intelligence • 5 min read</div>
+                        <h3 style="margin-bottom: 1rem;">How AI is Reshaping Web Development in 2026</h3>
+                        <p>Explore the impact of machine learning models on automated coding and dynamic UI generation.</p>
+                        <a href="contact.html" style="color: var(--primary-color); font-weight: 600;" data-i18n="read_more">Read More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="glass-card blog-card fade-in" style="transition-delay: 0.1s;">
+                    <div class="blog-img" style="background: none;"><img src="assets/img/blog-2.png" alt="SEO Marketing" style="width: 100%; height: 100%; object-fit: cover;"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">SEO & Marketing • 4 min read</div>
+                        <h3 style="margin-bottom: 1rem;">The Ultimate Guide to Core Web Vitals Optimization</h3>
+                        <p>Ensure your website ranks at the top of Google by mastering performance optimization techniques.</p>
+                        <a href="contact.html" style="color: var(--primary-color); font-weight: 600;" data-i18n="read_more">Read More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="glass-card blog-card fade-in" style="transition-delay: 0.2s;">
+                    <div class="blog-img" style="background: none;"><img src="assets/img/blog-3.png" alt="eCommerce Workspace" style="width: 100%; height: 100%; object-fit: cover;"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">Web Design • 6 min read</div>
+                        <h3 style="margin-bottom: 1rem;">Glassmorphism vs Neumorphism: The Future of UI</h3>
+                        <p>A deep dive into modern design trends and why high-end aesthetics matter for your enterprise.</p>
+                        <a href="contact.html" style="color: var(--primary-color); font-weight: 600;" data-i18n="read_more">Read More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Newsletter Subscription -->
+        <section class="section"
+            style="background: rgba(255,255,255,0.02); border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
+            <div class="container fade-in">
+                <div class="grid grid-2" style="align-items: center; gap: 4rem;">
+                    <div>
+                        <h2 class="text-gradient" style="font-size: 2.5rem; margin-bottom: 1rem;">Stay Ahead of the
+                            Curve</h2>
+                        <p style="font-size: 1.1rem; color: var(--text-muted);">Get exclusive web development insights,
+                            AI trends, and digital marketing strategies delivered directly to your inbox every week.</p>
+                    </div>
+                    <div>
+                        <form style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <input type="email" placeholder="Enter your email address"
+                                style="flex-grow: 1; padding: 15px 25px; border-radius: 30px; border: 1px solid var(--glass-border); background: var(--bg-surface); color: var(--text-main); font-size: 1rem; outline: none; transition: var(--transition);">
+                            <button type="submit" class="btn btn-primary"
+                                style="padding: 15px 40px; border-radius: 30px; border: none; cursor: pointer; font-size: 1rem; font-weight: 600;">Subscribe</button>
+                        </form>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 1rem; text-align: right;">We
+                            respect your privacy. No spam ever.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Banner -->
+        <section class="section">
+            <div class="container fade-in">
+                <div class="cta-banner">
+                    <div class="cta-content">
+                        <h2>Ready to Build Something Amazing?</h2>
+                        <p>Partner with our talented team to elevate your digital brand today.</p>
+                        <a href="contact.html" class="btn btn-outline"
+                            style="font-size: 1.1rem; padding: 15px 40px; border-radius: 30px;">Get Your Free Quote <i
+                                class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand fade-in">
+                    <a href="index.html" class="logo text-gradient">AI Agency.</a>
+                    <p data-i18n="footer_desc">A professional digital agency delivering high-end web development and AI
+                        solutions to global clients.</p>
+                    <h4 style="margin-top: 2rem; margin-bottom: 0.5rem; color: var(--text-main);">Follow Us</h4>
+                    <div class="social-links" style="margin-top: 0;">
+                        <a href="#" aria-label="Facebook" class="social-fb"><i class="ri-facebook-circle-fill"></i></a>
+                        <a href="#" aria-label="Instagram" class="social-ig"><i class="ri-instagram-line"></i></a>
+                        <a href="#" aria-label="TikTok" class="social-tt"><i class="ri-tiktok-fill"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links fade-in">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                        <li><a href="services.html" data-i18n="nav_services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links fade-in">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="pricing.html" data-i18n="nav_pricing">Pricing</a></li>
+                        <li><a href="blog.html" data-i18n="nav_blog">Blog</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links fade-in">
+                    <h4 data-i18n="nav_contact">Contact</h4>
+                    <ul>
+                        <li style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 10px;">
+                            <i class="ri-map-pin-line" style="color: var(--primary-color); margin-top:4px;"></i>
+                            <span data-i18n="contact_office">Office Location: Pakistan</span>
+                        </li>
+                        <li style="display: flex; gap: 8px; align-items: center; margin-bottom: 10px;">
+                            <i class="ri-mail-send-fill"
+                                style="color: #fff; background: linear-gradient(135deg, #3b82f6, #8b5cf6); padding: 5px; border-radius: 50%; font-size: 1.1rem; box-shadow: 0 2px 8px rgba(59,130,246,0.4);"></i>
+                            ansaarglobal.export@gmail.com
+                        </li>
+                        <li style="display: flex; gap: 8px; align-items: center;">
+                            <i class="ri-whatsapp-line" style="color: #25D366;"></i> +92 340 1350380
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom fade-in">
+                <p data-i18n="footer_rights">� 2026 AI Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/lang.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

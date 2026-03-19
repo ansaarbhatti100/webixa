@@ -1,0 +1,211 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | AI Digital Agency</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=6">
+    <link href="https://unpkg.com/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Floating Ramadan Logo -->
+    <div class="floating-ramadan fade-in">
+        <img src="assets/ramadan.svg" alt="Ramadan Kareem" />
+    </div>
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo text-gradient">AI Agency.</a>
+            <nav class="nav-links">
+                <a href="index.html" data-i18n="nav_home">Home</a>
+                <a href="about.html" class="active" data-i18n="nav_about">About Us</a>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+                <a href="pricing.html" data-i18n="nav_pricing">Pricing</a>
+                <a href="blog.html" data-i18n="nav_blog">Blog</a>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+            </nav>
+            <div class="nav-right">
+                <div class="lang-switcher">
+                    <button class="lang-btn">
+                        <i class="ri-global-line"></i>
+                        <span class="current-lang-text">English</span>
+                        <i class="ri-arrow-down-s-line"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <span class="lang-option active" onclick="changeLanguage('en')">English</span>
+                        <span class="lang-option" onclick="changeLanguage('ur')">????</span>
+                        <span class="lang-option" onclick="changeLanguage('ar')">???????</span>
+                        <span class="lang-option" onclick="changeLanguage('fr')">Fran�ais</span>
+                    </div>
+                </div>
+                <div class="menu-toggle"><span></span><span></span><span></span></div>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding-top: 100px;">
+        <!-- Page Header -->
+        <section class="section">
+            <div class="container text-center">
+                <h1 class="text-gradient fade-in" style="font-size: 3.5rem; margin-bottom: 2rem;"
+                    data-i18n="about_title">About Us</h1>
+            </div>
+        </section>
+
+        <!-- Founder Section -->
+        <section class="section">
+            <div class="container">
+                <div class="grid grid-2" style="align-items: center;">
+                    <div class="fade-in glass-card" style="padding: 0; overflow: hidden; display: flex; justify-content: center; align-items: center; min-height: 400px; border-radius: 20px;"><img src="assets/img/about-office.png" alt="Our Agency Office" style="width: 100%; height: 100%; object-fit: cover;"></div>
+                    <div class="fade-in">
+                        <h2 class="text-gradient" data-i18n="about_founder"
+                            style="margin-bottom: 1.5rem; font-size: 2.5rem;">Meet the Founder</h2>
+                        <p data-i18n="founder_desc" style="font-size: 1.1rem; margin-bottom: 2rem;">With over a decade
+                            of experience in software engineering and digital marketing, our founder leads a team of
+                            passionate developers dedicated to delivering excellence.</p>
+                        <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">We specialize in serving international
+                            clients, providing high-end tech solutions that adhere to global standards. Based in
+                            Pakistan, our agency operates with a worldwide reach, leveraging the best talent to build
+                            digital products that leave a lasting impact.</p>
+                        <h3 class="text-gradient" data-i18n="mission_title"
+                            style="margin-bottom: 1rem; margin-top: 2rem; font-size: 2rem;">Our Mission</h3>
+                        <p data-i18n="mission_desc" style="font-size: 1.1rem;">To empower businesses globally through
+                            innovative web technologies and AI-driven solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Core Values -->
+        <section class="section" style="background: rgba(255,255,255,0.01);">
+            <div class="container">
+                <div class="section-header text-center fade-in">
+                    <h2 class="text-gradient">Our Core Values</h2>
+                    <p>The principles that drive our agency forward every day.</p>
+                </div>
+                <div class="grid grid-3">
+                    <div class="glass-card fade-in text-center">
+                        <i class="ri-lightbulb-flash-line" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem; display: inline-block;"></i>
+                        <h3 style="margin-bottom: 1rem;">Innovation First</h3>
+                        <p>We leverage the latest technologies to keep our clients ahead of the curve.</p>
+                    </div>
+                    <div class="glass-card fade-in text-center">
+                        <i class="ri-medal-line" style="font-size: 3rem; color: var(--secondary-color); margin-bottom: 1rem; display: inline-block;"></i>
+                        <h3 style="margin-bottom: 1rem;">Uncompromising Excellence</h3>
+                        <p>We write clean, scalable code and design pixel-perfect layouts for top-tier performance.</p>
+                    </div>
+                    <div class="glass-card fade-in text-center">
+                        <i class="ri-earth-line" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem; display: inline-block;"></i>
+                        <h3 style="margin-bottom: 1rem;">Global Reach</h3>
+                        <p>Though based in Pakistan, we build world-class digital products for clients across all continents.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Team -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header text-center fade-in">
+                    <h2 class="text-gradient">Meet The Team</h2>
+                    <p>The talented minds behind the code and design.</p>
+                </div>
+                <div class="grid grid-3">
+                    <div class="fade-in text-center">
+                        <img src="assets/img/avatar-2.png" alt="Lead Developer" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary-color); margin-bottom: 1.5rem; background: var(--bg-surface); padding: 5px;">
+                        <h3 style="margin-bottom: 0.5rem;">Zain</h3>
+                        <p class="text-gradient" style="font-weight: 600; margin-bottom: 1rem;">Lead Full-Stack Developer</p>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Expert in React, Node.js, and crafting highly scalable architectures.</p>
+                    </div>
+                    <div class="fade-in text-center">
+                        <img src="assets/img/avatar-1.png" alt="UI/UX Designer" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid var(--secondary-color); margin-bottom: 1.5rem; background: var(--bg-surface); padding: 5px;">
+                        <h3 style="margin-bottom: 0.5rem;">Aisha</h3>
+                        <p class="text-gradient" style="font-weight: 600; margin-bottom: 1rem;">Head of UI/UX Design</p>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Specializes in turning complex ideas into intuitive, beautiful digital experiences.</p>
+                    </div>
+                    <div class="fade-in text-center">
+                        <img src="assets/img/avatar-3.png" alt="AI Specialist" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary-color); margin-bottom: 1.5rem; background: var(--bg-surface); padding: 5px;">
+                        <h3 style="margin-bottom: 0.5rem;">Fahad</h3>
+                        <p class="text-gradient" style="font-weight: 600; margin-bottom: 1rem;">Technical Lead</p>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Brings scalable databases to life within modern web applications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Banner -->
+        <section class="section">
+            <div class="container fade-in">
+                <div class="cta-banner">
+                    <div class="cta-content">
+                        <h2>Ready to Build Something Amazing?</h2>
+                        <p>Partner with our talented team to elevate your digital brand today.</p>
+                        <a href="contact.html" class="btn btn-outline" style="font-size: 1.1rem; padding: 15px 40px; border-radius: 30px;">Get Your Free Quote <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand fade-in">
+                    <a href="index.html" class="logo text-gradient">AI Agency.</a>
+                    <p data-i18n="footer_desc">A professional digital agency delivering high-end web development and AI
+                        solutions to global clients.</p>
+                    <h4 style="margin-top: 2rem; margin-bottom: 0.5rem; color: var(--text-main);">Follow Us</h4>
+                    <div class="social-links" style="margin-top: 0;">
+                        <a href="#" aria-label="Facebook" class="social-fb"><i class="ri-facebook-circle-fill"></i></a>
+                        <a href="#" aria-label="Instagram" class="social-ig"><i class="ri-instagram-line"></i></a>
+                        <a href="#" aria-label="TikTok" class="social-tt"><i class="ri-tiktok-fill"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links fade-in">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                        <li><a href="services.html" data-i18n="nav_services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links fade-in">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="pricing.html" data-i18n="nav_pricing">Pricing</a></li>
+                        <li><a href="blog.html" data-i18n="nav_blog">Blog</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links fade-in">
+                    <h4 data-i18n="nav_contact">Contact</h4>
+                    <ul>
+                        <li style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 10px;">
+                            <i class="ri-map-pin-line" style="color: var(--primary-color); margin-top:4px;"></i>
+                            <span data-i18n="contact_office">Office Location: Pakistan</span>
+                        </li>
+                        <li style="display: flex; gap: 8px; align-items: center; margin-bottom: 10px;">
+                            <i class="ri-mail-send-fill" style="color: #fff; background: linear-gradient(135deg, #3b82f6, #8b5cf6); padding: 5px; border-radius: 50%; font-size: 1.1rem; box-shadow: 0 2px 8px rgba(59,130,246,0.4);"></i> ansaarglobal.export@gmail.com
+                        </li>
+                        <li style="display: flex; gap: 8px; align-items: center;">
+                            <i class="ri-whatsapp-line" style="color: #25D366;"></i> +92 340 1350380
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom fade-in">
+                <p data-i18n="footer_rights">� 2026 AI Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/lang.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

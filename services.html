@@ -1,0 +1,273 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | AI Digital Agency</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=6">
+    <link href="https://unpkg.com/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Floating Ramadan Logo -->
+    <div class="floating-ramadan fade-in">
+        <img src="assets/ramadan.svg" alt="Ramadan Kareem" />
+    </div>
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo text-gradient">AI Agency.</a>
+            <nav class="nav-links">
+                <a href="index.html" data-i18n="nav_home">Home</a>
+                <a href="about.html" data-i18n="nav_about">About Us</a>
+                <a href="services.html" class="active" data-i18n="nav_services">Services</a>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+                <a href="pricing.html" data-i18n="nav_pricing">Pricing</a>
+                <a href="blog.html" data-i18n="nav_blog">Blog</a>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+            </nav>
+            <div class="nav-right">
+                <!-- Header Socials -->
+                <div class="header-socials">
+                    <a href="#" aria-label="Facebook" class="social-fb"><i class="ri-facebook-circle-fill"></i></a>
+                    <a href="#" aria-label="Instagram" class="social-ig"><i class="ri-instagram-line"></i></a>
+                    <a href="#" aria-label="TikTok" class="social-tt"><i class="ri-tiktok-fill"></i></a>
+                </div>
+                <div class="lang-switcher">
+                    <button class="lang-btn">
+                        <i class="ri-global-line"></i>
+                        <span class="current-lang-text">English</span>
+                        <i class="ri-arrow-down-s-line"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <span class="lang-option active" onclick="changeLanguage('en')">English</span>
+                        <span class="lang-option" onclick="changeLanguage('ur')">????</span>
+                        <span class="lang-option" onclick="changeLanguage('ar')">???????</span>
+                        <span class="lang-option" onclick="changeLanguage('fr')">Fran�ais</span>
+                    </div>
+                </div>
+                <div class="menu-toggle"><span></span><span></span><span></span></div>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding-top: 100px;">
+        <!-- Page Header -->
+        <section class="section">
+            <div class="container text-center">
+                <h1 class="text-gradient fade-in" style="font-size: 3.5rem; margin-bottom: 2rem;"
+                    data-i18n="services_title">Professional Services</h1>
+            </div>
+        </section>
+
+        <!-- Detailed Services -->
+        <section class="section">
+            <div class="container">
+                <div class="grid grid-3">
+                    <!-- Web Dev -->
+                    <div class="glass-card fade-in">
+                        <i class="ri-window-line"
+                            style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem; display: block;"></i>
+                        <h3 data-i18n="srv_web_title" style="margin-bottom: 1rem;">Website Design & Development</h3>
+                        <p data-i18n="srv_web_desc">Custom, responsive, and blazing fast websites tailored up to your
+                            brand.</p>
+                        <a href="contact.html" style="color: var(--primary-color); font-weight: 600;">Explore <i
+                                class="ri-arrow-right-line"></i></a>
+                    </div>
+
+                    <!-- eCommerce -->
+                    <div class="glass-card fade-in">
+                        <i class="ri-shopping-cart-2-line"
+                            style="font-size: 2.5rem; color: var(--secondary-color); margin-bottom: 1rem; display: block;"></i>
+                        <h3 data-i18n="srv_ecom_title" style="margin-bottom: 1rem;">eCommerce & Shopify</h3>
+                        <p data-i18n="srv_ecom_desc">High-converting online stores that drive sales and engage
+                            customers.</p>
+                        <a href="contact.html" style="color: var(--primary-color); font-weight: 600;">Explore <i
+                                class="ri-arrow-right-line"></i></a>
+                    </div>
+
+                    <!-- Custom Apps -->
+                    <div class="glass-card fade-in">
+                        <i class="ri-code-s-slash-line"
+                            style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem; display: block;"></i>
+                        <h3 data-i18n="srv_custom_title" style="margin-bottom: 1rem;">Custom Web Applications</h3>
+                        <p data-i18n="srv_custom_desc">Complex enterprise solutions built with cutting-edge technology.
+                        </p>
+                        <a href="contact.html" style="color: var(--primary-color); font-weight: 600;">Explore <i
+                                class="ri-arrow-right-line"></i></a>
+                    </div>
+
+                    <!-- SEO -->
+                    <div class="glass-card fade-in">
+                        <i class="ri-line-chart-line"
+                            style="font-size: 2.5rem; color: var(--secondary-color); margin-bottom: 1rem; display: block;"></i>
+                        <h3 data-i18n="srv_seo_title" style="margin-bottom: 1rem;">SEO & Performance</h3>
+                        <p data-i18n="srv_seo_desc">Data-driven optimization to rank higher and load faster.</p>
+                        <a href="contact.html" style="color: var(--primary-color); font-weight: 600;">Explore <i
+                                class="ri-arrow-right-line"></i></a>
+                    </div>
+
+                    <!-- WordPress -->
+                    <div class="glass-card fade-in">
+                        <i class="ri-layout-masonry-line"
+                            style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem; display: block;"></i>
+                        <h3 style="margin-bottom: 1rem;">WordPress Development</h3>
+                        <p>Flexible and manageable content systems built on the world's leading CMS.</p>
+                        <a href="contact.html" style="color: var(--primary-color); font-weight: 600;">Explore <i
+                                class="ri-arrow-right-line"></i></a>
+                    </div>
+
+                    <!-- Maintenance -->
+                    <div class="glass-card fade-in">
+                        <i class="ri-tools-line"
+                            style="font-size: 2.5rem; color: var(--secondary-color); margin-bottom: 1rem; display: block;"></i>
+                        <h3 style="margin-bottom: 1rem;">Website Maintenance</h3>
+                        <p>Ongoing support to ensure your website operates smoothly and securely 24/7.</p>
+                        <a href="contact.html" style="color: var(--primary-color); font-weight: 600;">Explore <i
+                                class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Approach -->
+        <section class="section">
+            <div class="container">
+                <div class="grid grid-2" style="align-items: center; gap: 4rem;">
+                    <div class="fade-in">
+                        <h2 class="text-gradient" style="font-size: 2.5rem; margin-bottom: 1.5rem;">Our Approach</h2>
+                        <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">We don't just build websites; we build scalable digital solutions that drive business growth. Our development team works directly with you to understand your core objectives before writing a single line of code.</p>
+                        <p style="font-size: 1.1rem; margin-bottom: 2rem;">By combining modern frontend frameworks, secure backend architectures, and beautiful UI/UX design, we ensure that every project we deliver is both beautiful and functional.</p>
+                        <ul style="list-style: none;">
+                            <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 10px;"><i class="ri-check-line" style="color: var(--primary-color);"></i> Direct Developer Communication</li>
+                            <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 10px;"><i class="ri-check-line" style="color: var(--primary-color);"></i> Agile Development Process</li>
+                            <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 10px;"><i class="ri-check-line" style="color: var(--primary-color);"></i> Post-Launch Support & Maintenance</li>
+                        </ul>
+                    </div>
+                    <div class="fade-in glass-card" style="padding: 0; overflow: hidden; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
+                        <img src="assets/img/services-approach.png" alt="Our Team Collaborating" style="width: 100%; height: auto; object-fit: cover; display: block;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Process (Timeline) -->
+        <section class="section" style="background: rgba(255,255,255,0.01);">
+            <div class="container">
+                <div class="section-header text-center fade-in">
+                    <h2 class="text-gradient">How We Work</h2>
+                    <p>A proven, transparent process from concept to deployment.</p>
+                </div>
+                <div class="process-timeline">
+                    <!-- Step 1 -->
+                    <div class="process-step fade-in">
+                        <div class="step-icon"><i class="ri-search-eye-line"></i></div>
+                        <div class="step-content">
+                            <h3>1. Discovery & Strategy</h3>
+                            <p>We analyze your business needs, target audience, and competitors to formulate a winning digital strategy.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="process-step fade-in">
+                        <div class="step-icon"><i class="ri-palette-line"></i></div>
+                        <div class="step-content">
+                            <h3>2. Design & Prototyping</h3>
+                            <p>Our UI/UX team crafts stunning layouts and interactive prototypes for your approval before development begins.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="process-step fade-in">
+                        <div class="step-icon"><i class="ri-code-s-slash-line"></i></div>
+                        <div class="step-content">
+                            <h3>3. Development & Testing</h3>
+                            <p>We write clean, secure, and scalable code, rigorously testing performance across all devices and browsers.</p>
+                        </div>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="process-step fade-in">
+                        <div class="step-icon"><i class="ri-rocket-line"></i></div>
+                        <div class="step-content">
+                            <h3>4. Launch & Support</h3>
+                            <p>Once approved, we deploy your project globally and provide ongoing support to ensure peak performance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Banner -->
+        <section class="section">
+            <div class="container fade-in">
+                <div class="cta-banner">
+                    <div class="cta-content">
+                        <h2>Need a Custom Solution?</h2>
+                        <p>Let's discuss how our services can help you generate more revenue and dominate your market.</p>
+                        <a href="contact.html" class="btn btn-outline" style="font-size: 1.1rem; padding: 15px 40px; border-radius: 30px;">Discuss Your Project <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand fade-in">
+                    <a href="index.html" class="logo text-gradient">AI Agency.</a>
+                    <p data-i18n="footer_desc">A professional digital agency delivering high-end web development and AI
+                        solutions to global clients.</p>
+                    <h4 style="margin-top: 2rem; margin-bottom: 0.5rem; color: var(--text-main);">Follow Us</h4>
+                    <div class="social-links" style="margin-top: 0;">
+                        <a href="#" aria-label="Facebook" class="social-fb"><i class="ri-facebook-circle-fill"></i></a>
+                        <a href="#" aria-label="Instagram" class="social-ig"><i class="ri-instagram-line"></i></a>
+                        <a href="#" aria-label="TikTok" class="social-tt"><i class="ri-tiktok-fill"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links fade-in">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                        <li><a href="services.html" data-i18n="nav_services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links fade-in">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="pricing.html" data-i18n="nav_pricing">Pricing</a></li>
+                        <li><a href="blog.html" data-i18n="nav_blog">Blog</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links fade-in">
+                    <h4 data-i18n="nav_contact">Contact</h4>
+                    <ul>
+                        <li style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 10px;">
+                            <i class="ri-map-pin-line" style="color: var(--primary-color); margin-top:4px;"></i>
+                            <span data-i18n="contact_office">Office Location: Pakistan</span>
+                        </li>
+                        <li style="display: flex; gap: 8px; align-items: center; margin-bottom: 10px;">
+                            <i class="ri-mail-send-fill" style="color: #fff; background: linear-gradient(135deg, #3b82f6, #8b5cf6); padding: 5px; border-radius: 50%; font-size: 1.1rem; box-shadow: 0 2px 8px rgba(59,130,246,0.4);"></i> ansaarglobal.export@gmail.com
+                        </li>
+                        <li style="display: flex; gap: 8px; align-items: center;">
+                            <i class="ri-whatsapp-line" style="color: #25D366;"></i> +92 340 1350380
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom fade-in">
+                <p data-i18n="footer_rights">� 2026 AI Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/lang.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

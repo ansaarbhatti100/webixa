@@ -1,0 +1,329 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Digital Agency | Web Development & AI Solutions</title>
+  <meta name="description" content="A professional digital agency delivering high-end web development and AI solutions to global clients.">
+  <link rel="stylesheet" href="assets/css/style.css?v=6">
+  <link href="https://unpkg.com/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Floating Ramadan Logo -->
+  <div class="floating-ramadan fade-in">
+    <img src="assets/ramadan.svg" alt="Ramadan Kareem" />
+  </div>
+  
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo text-gradient">AI Agency.</a>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="active" data-i18n="nav_home">Home</a>
+        <a href="about.html" data-i18n="nav_about">About Us</a>
+        <a href="services.html" data-i18n="nav_services">Services</a>
+        <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+        <a href="pricing.html" data-i18n="nav_pricing">Pricing</a>
+        <a href="blog.html" data-i18n="nav_blog">Blog</a>
+        <a href="contact.html" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <!-- Header Socials -->
+        <div class="header-socials">
+          <a href="#" aria-label="Facebook" class="social-fb"><i class="ri-facebook-circle-fill"></i></a>
+          <a href="#" aria-label="Instagram" class="social-ig"><i class="ri-instagram-line"></i></a>
+          <a href="#" aria-label="TikTok" class="social-tt"><i class="ri-tiktok-fill"></i></a>
+        </div>
+        <!-- Language Switcher -->
+        <div class="lang-switcher">
+          <button class="lang-btn">
+            <i class="ri-global-line"></i>
+            <span class="current-lang-text">English</span>
+            <i class="ri-arrow-down-s-line"></i>
+          </button>
+          <div class="lang-dropdown">
+            <span class="lang-option active" onclick="changeLanguage('en')">English</span>
+            <span class="lang-option" onclick="changeLanguage('ur')">????</span>
+            <span class="lang-option" onclick="changeLanguage('ar')">???????</span>
+            <span class="lang-option" onclick="changeLanguage('fr')">Fran�ais</span>
+          </div>
+        </div>
+
+        <div class="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content fade-in">
+          <h1 class="text-gradient" data-i18n="hero_title">We Build Powerful Digital Experiences</h1>
+          <p data-i18n="hero_subtitle">Specializing in web development, AI-powered solutions, and digital transformation for global brands.</p>
+          <div class="hero-btns">
+            <a href="contact.html" class="btn btn-primary" data-i18n="btn_quote">Get a Free Quote</a>
+            <a href="portfolio.html" class="btn btn-outline" data-i18n="btn_portfolio">View Portfolio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Trust Slider -->
+    <section class="clients-section fade-in">
+      <div class="clients-track">
+        <img src="assets/img/logo-placeholder-1.png" alt="Client 1">
+        <img src="assets/img/logo-placeholder-2.png" alt="Client 2">
+        <img src="assets/img/logo-placeholder-3.png" alt="Client 3">
+        <img src="assets/img/logo-placeholder-4.png" alt="Client 4">
+        <!-- Duplicate for infinite scroll -->
+        <img src="assets/img/logo-placeholder-1.png" alt="Client 1">
+        <img src="assets/img/logo-placeholder-2.png" alt="Client 2">
+        <img src="assets/img/logo-placeholder-3.png" alt="Client 3">
+        <img src="assets/img/logo-placeholder-4.png" alt="Client 4">
+      </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2 class="text-gradient" data-i18n="services_preview">Our Services</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="glass-card fade-in">
+            <i class="ri-macbook-line" style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem; display: block;"></i>
+            <h3 data-i18n="srv_web_title">Website Design & Development</h3>
+            <p data-i18n="srv_web_desc">Custom, responsive, and blazing fast websites tailored to your brand.</p>
+          </div>
+          <div class="glass-card fade-in">
+            <i class="ri-shopping-cart-2-line" style="font-size: 2.5rem; color: var(--secondary-color); margin-bottom: 1rem; display: block;"></i>
+            <h3 data-i18n="srv_ecom_title">eCommerce & Shopify</h3>
+            <p data-i18n="srv_ecom_desc">High-converting online stores that drive sales and engage customers.</p>
+          </div>
+          <div class="glass-card fade-in">
+            <i class="ri-database-2-line" style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem; display: block;"></i>
+            <h3 data-i18n="srv_custom_title">Custom Web Applications</h3>
+            <p data-i18n="srv_custom_desc">Complex enterprise solutions built with cutting-edge technology.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us (Simple layout) -->
+    <section class="section" style="background: rgba(255,255,255,0.01);">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2 class="text-gradient" data-i18n="why_choose_us">Why Choose Us</h2>
+        </div>
+        <div class="grid grid-2" style="align-items: center;">
+          <div class="fade-in">
+            <h3 style="margin-bottom: 1.5rem; font-size: 2rem;">Innovation at Core</h3>
+            <p>We blend modern aesthetics with powerful engineering. Whether it's a sleek corporate site or a massive scalable web app, we deliver performance that outclasses the competition.</p>
+            <ul style="margin-top: 1.5rem;">
+              <li style="margin-bottom: 0.8rem;"><i class="ri-check-line" style="color: var(--primary-color); margin-right: 10px;"></i> Global Standards</li>
+              <li style="margin-bottom: 0.8rem;"><i class="ri-check-line" style="color: var(--primary-color); margin-right: 10px;"></i> AI-Powered Solutions</li>
+              <li style="margin-bottom: 0.8rem;"><i class="ri-check-line" style="color: var(--primary-color); margin-right: 10px;"></i> Dedicated Support</li>
+            </ul>
+          </div>
+          <div class="fade-in glass-card" style="text-align: center; border: 1px solid var(--primary-color);">
+            <i class="ri-rocket-line" style="font-size: 4rem; background: var(--gradient-neon); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+            <h3 class="text-gradient" style="margin-top: 1rem;">100+ Projects Delivered</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Stats Counter -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="stats-section fade-in">
+          <div class="grid grid-4" style="gap: 2rem;">
+            <div class="stat-box">
+              <div class="stat-number" data-target="150">0</div>
+              <div class="stat-label">Projects Delivered</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-number" data-target="50">0</div>
+              <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-number" data-target="15">0</div>
+              <div class="stat-label">Expert Devs</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-number" data-target="5">0</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Portfolio -->
+    <section class="section featured-portfolio">
+      <div class="container">
+        <div class="section-header fade-in" style="display: flex; justify-content: space-between; align-items: flex-end;">
+          <div>
+            <h2 class="text-gradient">Featured Work</h2>
+            <p>A glimpse into our latest digital masterpieces.</p>
+          </div>
+          <a href="portfolio.html" class="btn btn-outline" style="display: none; /* Can be enabled later */">View All</a>
+        </div>
+        <div class="grid grid-3">
+          <div class="featured-item fade-in">
+            <img src="assets/img/portfolio-fintech.png" alt="FinTech" style="width: 100%; height: 100%; object-fit: cover;">
+            <div class="featured-info">
+              <h3>FinTech Dashboard</h3>
+              <p style="margin-bottom: 0;">Business / Web App</p>
+            </div>
+          </div>
+          <div class="featured-item fade-in">
+            <img src="assets/img/portfolio-fashion.png" alt="Fashion" style="width: 100%; height: 100%; object-fit: cover;">
+            <div class="featured-info">
+              <h3>Moda Fashion Store</h3>
+              <p style="margin-bottom: 0;">eCommerce / Shopify</p>
+            </div>
+          </div>
+          <div class="featured-item fade-in">
+            <img src="assets/img/portfolio-crypto.png" alt="Crypto" style="width: 100%; height: 100%; object-fit: cover;">
+            <div class="featured-info">
+              <h3>Crypto Landing Page</h3>
+              <p style="margin-bottom: 0;">Landing Page / Web3</p>
+            </div>
+          </div>
+        </div>
+        <div class="text-center fade-in" style="margin-top: 3rem;">
+           <a href="portfolio.html" class="btn btn-primary">Discover More Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" style="background: rgba(255,255,255,0.01);">
+      <div class="container">
+        <div class="section-header fade-in text-center">
+          <h2 class="text-gradient">Client Success Stories</h2>
+          <p>Don't just take our word for it. See what our partners say.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="testimonial-card fade-in">
+            <div class="rating">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"AI Agency transformed our completely outdated e-commerce store into a high-converting masterpiece. Our sales jumped 40% in the first month!"</p>
+            <div class="testimonial-author">
+              <img src="assets/img/avatar-1.png" alt="Sarah J." class="author-avatar" style="background: #fff; padding: 5px;">
+              <div class="author-info">
+                <h4>Sarah Jenkins</h4>
+                <span>CEO, Moda Fashion</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card fade-in">
+             <div class="rating">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"The dashboard they built for our Fintech startup is not only blazing fast but incredibly intuitive. The code quality is top-tier."</p>
+            <div class="testimonial-author">
+              <img src="assets/img/avatar-2.png" alt="David M." class="author-avatar" style="background: #fff; padding: 5px;">
+              <div class="author-info">
+                <h4>David Miller</h4>
+                <span>CTO, PayFlow</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card fade-in">
+             <div class="rating">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"We needed a web app developed quickly without sacrificing quality. AI Agency delivered ahead of schedule. Truly absolute professionals."</p>
+            <div class="testimonial-author">
+              <img src="assets/img/avatar-3.png" alt="Ahmed K." class="author-avatar" style="background: #fff; padding: 5px;">
+              <div class="author-info">
+                <h4>Ahmed Khan</h4>
+                <span>Founder, RealEstate Pro</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="section">
+      <div class="container fade-in">
+        <div class="cta-banner">
+          <div class="cta-content">
+            <h2>Ready to Transform Your Digital Presence?</h2>
+            <p>Let's build something extraordinary together. Get in touch for a free consultation and project estimate.</p>
+            <a href="contact.html" class="btn btn-outline" style="font-size: 1.1rem; padding: 15px 40px; border-radius: 30px;">Start Your Project Now <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand fade-in">
+          <a href="index.html" class="logo text-gradient">AI Agency.</a>
+          <p data-i18n="footer_desc">A professional digital agency delivering high-end web development and AI solutions to global clients.</p>
+                    <h4 style="margin-top: 2rem; margin-bottom: 0.5rem; color: var(--text-main);">Follow Us</h4>
+          <div class="social-links" style="margin-top: 0;">
+            <a href="#" aria-label="Facebook" class="social-fb"><i class="ri-facebook-circle-fill"></i></a>
+            <a href="#" aria-label="Instagram" class="social-ig"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="TikTok" class="social-tt"><i class="ri-tiktok-fill"></i></a>
+          </div>
+        </div>
+        <div class="footer-links fade-in">
+          <h4>Links</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+            <li><a href="services.html" data-i18n="nav_services">Services</a></li>
+          </ul>
+        </div>
+        <div class="footer-links fade-in">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="pricing.html" data-i18n="nav_pricing">Pricing</a></li>
+            <li><a href="blog.html" data-i18n="nav_blog">Blog</a></li>
+            <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links fade-in">
+          <h4 data-i18n="nav_contact">Contact</h4>
+          <ul>
+            <li style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 10px;">
+              <i class="ri-map-pin-line" style="color: var(--primary-color); margin-top:4px;"></i> 
+              <span data-i18n="contact_office">Office Location: Pakistan</span>
+            </li>
+            <li style="display: flex; gap: 8px; align-items: center; margin-bottom: 10px;">
+              <i class="ri-mail-send-fill" style="color: #fff; background: linear-gradient(135deg, #3b82f6, #8b5cf6); padding: 5px; border-radius: 50%; font-size: 1.1rem; box-shadow: 0 2px 8px rgba(59,130,246,0.4);"></i> ansaarglobal.export@gmail.com
+            </li>
+            <li style="display: flex; gap: 8px; align-items: center;">
+              <i class="ri-whatsapp-line" style="color: #25D366;"></i> +92 340 1350380
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom fade-in">
+        <p data-i18n="footer_rights">� 2026 AI Agency. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/lang.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
